@@ -6,6 +6,8 @@
 
 AgentVault is a friendly desktop app that collects the files and long-term memories your AI coding agents produce into a visual bookshelf — no knowledge-base setup, no command line, no cloud account, no registration.
 
+![AgentVault overview](docs/screenshot-overview.png)
+
 > Full Chinese guide: [README.zh-CN.md](README.zh-CN.md) · [使用说明.md](使用说明.md)
 
 ---

@@ -2,6 +2,8 @@
 
 **把各个 AI 助手产出的文件和长期记忆，收拢到一个你能用鼠标点开的地方。不用会知识库，不用敲命令行，不用注册账号。**
 
+![AgentVault 总览界面](docs/screenshot-overview.png)
+
 [English](README.md) · [简体中文](README.zh-CN.md)
 
 更详细的玩法见 [使用说明.md](使用说明.md)。
