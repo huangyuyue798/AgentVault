@@ -134,8 +134,8 @@ select { border:1px solid var(--line); border-radius:8px; padding:8px 11px; font
 /* ---------- 图书馆视图 ---------- */
 .library-top { display:flex; justify-content:space-between; align-items:flex-end; gap:16px; margin-bottom:22px; flex-wrap:wrap; }
 .library-title { display:flex; align-items:center; gap:14px; }
-.library-logo { width:48px; height:48px; border-radius:12px; background:#f3e9d8; color:#8a6a3c; display:flex; align-items:center; justify-content:center; font-size:24px; }
-.library-title h2 { font-size:20px; font-weight:600; color:#3a2e1f; }
+.library-logo { width:48px; height:48px; border-radius:12px; background:var(--accent-soft); color:var(--accent); display:flex; align-items:center; justify-content:center; font-size:24px; }
+.library-title h2 { font-size:20px; font-weight:600; color:var(--text); }
 .library-title p { color:var(--muted); font-size:12px; }
 .library-tools { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
 .library-tools input[type=text] { flex:none; width:180px; }
