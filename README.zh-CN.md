@@ -10,6 +10,22 @@
 
 ---
 
+## 界面预览
+
+| 总览 — 归档状态一目了然，每日产出波浪图 | 我的资料库 — 项目和记忆变成书架上的书 |
+|---|---|
+| ![总览](docs/screenshot-overview.png) | ![资料库](docs/screenshot-library.png) |
+
+| 全文搜索 — 搜每篇文档的内容 | 时间线 — 产出思维导图，点节点直接开文件 |
+|---|---|
+| ![搜索](docs/screenshot-search.png) | ![时间线](docs/screenshot-timeline.png) |
+
+| Skill 注入 — 一键给 9 个 Agent 平台装上触发式技能 |
+|---|
+| ![Skill 注入](docs/screenshot-skill-injection.png) |
+
+---
+
 ## 适合谁
 
 - 你用**不止一个 AI 助手**（Claude Code、Cursor、WorkBuddy、Codex、Pi、DSH、Qoder、OpenCode、ZCode），想把它们产出的东西放一起；
