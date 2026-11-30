@@ -22,9 +22,9 @@ AgentVault is a friendly desktop app that collects the files and long-term memor
 |---|---|
 | ![Search](docs/screenshot-search.png) | ![Timeline](docs/screenshot-timeline.png) |
 
-| Skill injection — one click installs a trigger skill into 9 agent platforms |
-|---|
-| ![Skill injection](docs/screenshot-skill-injection.png) |
+| Skill injection — one click installs a trigger skill into 9 agent platforms | Settings — interface language and 5 themes |
+|---|---|
+| ![Skill injection](docs/screenshot-skill-injection.png) | ![Settings](docs/screenshot-settings.png) |
 
 ---
 
