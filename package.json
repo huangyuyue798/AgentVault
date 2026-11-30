@@ -1,0 +1,15 @@
+{
+  "name": "agent-vault",
+  "version": "1.0.0",
+  "description": "多平台 Agent 资料库：把产物与长期记忆归档到软件所在目录，并向多个 Agent 平台注入归档规则 skill",
+  "main": "src/main.js",
+  "author": "AgentVault",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "node build/build.js --platform win32",
+    "build:mac": "node build/build.js --platform darwin",
+    "build:linux": "node build/build.js --platform linux",
+    "build:all": "node build/build.js --platform all"
+  }
+}

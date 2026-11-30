@@ -1,0 +1,27 @@
+# 依赖
+node_modules/
+
+# 构建产物与缓存
+dist/
+build/.cache/
+build/*.exe
+build/*.msi
+build/*.dmg
+build/*.AppImage
+*.zip
+*.tar.gz
+
+# 运行时生成的本机资料库（含用户私有数据）
+资料库/
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# 日志与临时文件
+*.log
+.tmp/
+temp/
