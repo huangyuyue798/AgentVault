@@ -20,9 +20,9 @@
 |---|---|
 | ![搜索](docs/screenshot-search.png) | ![时间线](docs/screenshot-timeline.png) |
 
-| Skill 注入 — 一键给 9 个 Agent 平台装上触发式技能 |
-|---|
-| ![Skill 注入](docs/screenshot-skill-injection.png) |
+| Skill 注入 — 一键给 9 个 Agent 平台装上触发式技能 | 设置 — 界面语言与 5 套主题 |
+|---|---|
+| ![Skill 注入](docs/screenshot-skill-injection.png) | ![设置](docs/screenshot-settings.png) |
 
 ---
 
