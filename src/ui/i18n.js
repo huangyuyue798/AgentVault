@@ -159,7 +159,17 @@ const DICT = {
     'cli.quickHint': '点击命令直接填入输入框，可再修改参数后执行：',
     'cli.exit': '已返回图形界面',
     'common.error': '出错：', 'common.close': '关闭', 'common.minimize': '最小化', 'common.maximize': '最大化/还原', 'common.preview': '预览', 'common.ok': '确定',
-    'ok': 'OK'
+    'ok': 'OK',
+    // 补充：之前硬编码未翻译的文案
+    'about.officialDoc': '官方文档',
+    'cover.python': 'Python：', 'cover.pillow': 'Pillow：',
+    'boot.loadError': '界面加载出错：', 'boot.backendError': '后台请求失败：', 'boot.unknown': '未知错误', 'boot.noBackend': '后台未连接，请重启软件',
+    'cli.arg.keyword': '关键词', 'cli.arg.project': '项目', 'cli.arg.file': '文件', 'cli.arg.content': '内容', 'cli.arg.path': '相对路径',
+    'theme.classic': '经典蓝', 'theme.classic.desc': '清爽专业',
+    'theme.wood': '暖木', 'theme.wood.desc': '图书馆暖色',
+    'theme.forest': '墨绿', 'theme.forest.desc': '沉静自然',
+    'theme.sakura': '樱花', 'theme.sakura.desc': '柔和粉调',
+    'theme.midnight': '暗夜', 'theme.midnight.desc': '深色护眼'
   },
   en: {
     'app.title': 'AgentVault', 'app.subtitle': 'One library for all your agents',
@@ -303,7 +313,17 @@ const DICT = {
     'cli.quickHint': 'Click a command to fill the input, edit arguments, then run:',
     'cli.exit': 'Returned to graphical mode',
     'common.error': 'Error: ', 'common.close': 'Close', 'common.minimize': 'Minimize', 'common.maximize': 'Maximize / restore', 'common.preview': 'Preview', 'common.ok': 'OK',
-    'ok': 'OK'
+    'ok': 'OK',
+    // Previously hardcoded strings now translated
+    'about.officialDoc': 'Official docs',
+    'cover.python': 'Python: ', 'cover.pillow': 'Pillow: ',
+    'boot.loadError': 'UI load error: ', 'boot.backendError': 'Backend request failed: ', 'boot.unknown': 'Unknown error', 'boot.noBackend': 'Backend not connected, please restart the app',
+    'cli.arg.keyword': 'keyword', 'cli.arg.project': 'project', 'cli.arg.file': 'file', 'cli.arg.content': 'content', 'cli.arg.path': 'path',
+    'theme.classic': 'Classic Blue', 'theme.classic.desc': 'Clean & professional',
+    'theme.wood': 'Warm Wood', 'theme.wood.desc': 'Cozy library tone',
+    'theme.forest': 'Forest Green', 'theme.forest.desc': 'Calm & natural',
+    'theme.sakura': 'Sakura Pink', 'theme.sakura.desc': 'Soft & gentle',
+    'theme.midnight': 'Midnight', 'theme.midnight.desc': 'Dark & eye-friendly'
   }
 };
 
