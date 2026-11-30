@@ -79,11 +79,11 @@ Plain local text files. Core features need no account, no telemetry, no network.
 
 | Platform | Package |
 |---|---|
-| Windows | `AgentVault-Setup.exe` (installer) or `AgentVault-win32-绿色版.zip` (portable) |
+| Windows | [AgentVault-Setup.exe](https://github.com/huangyuyue798/AgentVault/releases/download/v1.0.0/AgentVault-Setup.exe) (installer) or [AgentVault-win32-portable.zip](https://github.com/huangyuyue798/AgentVault/releases/download/v1.0.0/AgentVault-win32-portable.zip) (portable) |
 | macOS | `dist/AgentVault-darwin/AgentVault.app` (rebuild on a Mac with `build/build-mac.sh` for full framework links) |
 | Linux | `dist/AgentVault-linux/AgentVault` |
 
-Published builds appear on the [Releases](../../releases) page. To build from source:
+Published builds: [v1.0.0 Releases](https://github.com/huangyuyue798/AgentVault/releases/tag/v1.0.0). To build from source:
 
 ```bash
 npm install          # requires Node.js + npm
