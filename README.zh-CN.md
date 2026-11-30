@@ -77,11 +77,11 @@
 
 | 系统 | 包 |
 |---|---|
-| Windows | `AgentVault-Setup.exe`（安装包）或 `AgentVault-win32-绿色版.zip`（便携版） |
+| Windows | [AgentVault-Setup.exe](https://github.com/huangyuyue798/AgentVault/releases/download/v1.0.0/AgentVault-Setup.exe)（安装包）或 [AgentVault-win32-portable.zip](https://github.com/huangyuyue798/AgentVault/releases/download/v1.0.0/AgentVault-win32-portable.zip)（便携版） |
 | macOS | `dist/AgentVault-darwin/AgentVault.app`（正式使用请在 Mac 上用 `build/build-mac.sh` 重建） |
 | Linux | `dist/AgentVault-linux/AgentVault` |
 
-构建好的版本会发布到 [Releases](../../releases) 页面。从源码构建：
+已发布版本：[v1.0.0 Releases](https://github.com/huangyuyue798/AgentVault/releases/tag/v1.0.0)。从源码构建：
 
 ```bash
 npm install          # 需要 Node.js + npm
