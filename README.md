@@ -89,4 +89,4 @@ dist/           built portable packages (not committed)
 
 ## License
 
-MIT. Third-party components: marked (MIT); optional DreamLite covers use model weights under CC BY-NC 4.0 — you supply them yourself.
+[MIT](LICENSE). Third-party components: marked (MIT); optional DreamLite covers use model weights under CC BY-NC 4.0 — you supply them yourself.

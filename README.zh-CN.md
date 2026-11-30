@@ -87,4 +87,4 @@ dist/           构建产物（不入库）
 
 ## 许可
 
-MIT。第三方组件：marked（MIT）；可选 DreamLite 封面使用 CC BY-NC 4.0 模型权重，需自行获取。
+[MIT](LICENSE)。第三方组件：marked（MIT）；可选 DreamLite 封面使用 CC BY-NC 4.0 模型权重，需自行获取。
