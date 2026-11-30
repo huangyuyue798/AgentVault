@@ -4,6 +4,7 @@
   --text:#1f2329; --muted:#6b7280; --muted2:#9ca3af;
   --accent:#3b6fd4; --accent-soft:#eaf1fc; --green:#1d9e75; --red:#c74b4b;
   --amber:#BA7517; --radius:10px; --tb-bg:#eef1f6; --sidebar-bg:#fff; --nav-hover:#f4f6f9;
+  --cover-a:#eef2fb; --cover-b:#dce6f8; --cover-ink:#5b6f9e; --cover-badge:rgba(255,255,255,.9); --cover-badge-ink:#4a5f8a; --shelf-a:#b9c8e0; --shelf-b:#8fa4c8;
 }
 /* 主题：经典蓝(默认) / 暖木 / 墨绿 / 暗夜 / 樱花 */
 body[data-theme="wood"] {
@@ -11,24 +12,28 @@ body[data-theme="wood"] {
   --text:#4a3b2c; --muted:#8b7a66; --muted2:#b3a48f;
   --accent:#b5793a; --accent-soft:#f5e9d8; --green:#6b8e4f; --red:#b5563f;
   --amber:#A56A1E; --tb-bg:#f0e8dc; --sidebar-bg:#fffaf3; --nav-hover:#f4ece0;
+  --cover-a:#f0e8dc; --cover-b:#e2d3bd; --cover-ink:#8a7a63; --cover-badge:rgba(255,253,249,.9); --cover-badge-ink:#5a4a35; --shelf-a:#b99468; --shelf-b:#8a6a45;
 }
 body[data-theme="forest"] {
   --bg:#eff5f1; --surface:#ffffff; --line:#d8e6dc; --line-soft:#eaf2ec;
   --text:#1f3328; --muted:#5f7869; --muted2:#93a99a;
   --accent:#2f7d5b; --accent-soft:#e2f0e8; --green:#1d9e75; --red:#c25b4b;
   --amber:#8A6A20; --tb-bg:#e3eee7; --sidebar-bg:#fbfffc; --nav-hover:#eaf3ed;
+  --cover-a:#e3eee7; --cover-b:#cbe0d2; --cover-ink:#5c7d68; --cover-badge:rgba(255,255,255,.9); --cover-badge-ink:#2f5c43; --shelf-a:#8fb99d; --shelf-b:#66977a;
 }
 body[data-theme="sakura"] {
   --bg:#fbf3f5; --surface:#ffffff; --line:#f0dde3; --line-soft:#f8edf0;
   --text:#3d2b31; --muted:#8a6a73; --muted2:#b99aa3;
   --accent:#c2567b; --accent-soft:#fae7ef; --green:#4f9e7e; --red:#c0455f;
   --amber:#B06A3E; --tb-bg:#f8e9ee; --sidebar-bg:#fffafc; --nav-hover:#f8edf1;
+  --cover-a:#f8e9ee; --cover-b:#f0d3de; --cover-ink:#a06b7e; --cover-badge:rgba(255,255,255,.9); --cover-badge-ink:#7c3d55; --shelf-a:#d9a8b8; --shelf-b:#bf8298;
 }
 body[data-theme="midnight"] {
   --bg:#1a1d24; --surface:#242832; --line:#343945; --line-soft:#2c313c;
   --text:#e4e7ec; --muted:#9aa3b2; --muted2:#6b7482;
   --accent:#6f9bff; --accent-soft:#2b3a5c; --green:#3fbf94; --red:#e06c6c;
   --amber:#E0A94A; --tb-bg:#15181e; --sidebar-bg:#20242d; --nav-hover:#2b303b;
+  --cover-a:#2b303b; --cover-b:#20242d; --cover-ink:#9aa3b2; --cover-badge:rgba(52,57,69,.9); --cover-badge-ink:#c9d2e0; --shelf-a:#3a4150; --shelf-b:#282e39;
 }
 body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); font-size:13px; line-height:1.6; height:100vh; display:flex; flex-direction:column; overflow:hidden; }
 .app { display:flex; flex:1; min-height:0; }
@@ -139,24 +144,24 @@ select { border:1px solid var(--line); border-radius:8px; padding:8px 11px; font
 .seg-btn.active { background:var(--accent); color:#fff; }
 .library-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(168px,1fr)); gap:24px 20px; padding:6px 2px 30px; }
 .book { position:relative; cursor:pointer; }
-.book-cover { position:relative; width:100%; aspect-ratio:420/600; border-radius:6px 10px 10px 6px; overflow:hidden; background:linear-gradient(135deg,#e9e3d6,#d8cfbd); box-shadow:2px 4px 14px rgba(60,45,25,.18),inset 4px 0 8px rgba(0,0,0,.12); transition:transform .18s,box-shadow .18s; }
-.book:hover .book-cover { transform:translateY(-5px); box-shadow:4px 10px 22px rgba(60,45,25,.26),inset 4px 0 8px rgba(0,0,0,.12); }
+.book-cover { position:relative; width:100%; aspect-ratio:420/600; border-radius:6px 10px 10px 6px; overflow:hidden; background:linear-gradient(135deg,var(--cover-a),var(--cover-b)); box-shadow:2px 4px 14px rgba(0,0,0,.14),inset 4px 0 8px rgba(0,0,0,.08); transition:transform .18s,box-shadow .18s; }
+.book:hover .book-cover { transform:translateY(-5px); box-shadow:4px 10px 22px rgba(0,0,0,.22),inset 4px 0 8px rgba(0,0,0,.12); }
 .book-cover img { width:100%; height:100%; object-fit:cover; display:block; }
 .book-spine { position:absolute; left:0; top:0; bottom:0; width:10px; background:linear-gradient(90deg,rgba(0,0,0,.28),rgba(255,255,255,.06)); }
-.book-placeholder { width:100%; height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; color:#8a7a63; font-size:12px; text-align:center; padding:16px; }
+.book-placeholder { width:100%; height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; color:var(--cover-ink); font-size:12px; text-align:center; padding:16px; }
 .book-placeholder .ph-icon { font-size:38px; opacity:.5; }
-.book-badge { position:absolute; top:8px; right:8px; font-size:10px; padding:2px 8px; border-radius:20px; background:rgba(255,255,255,.9); color:#5a4a35; }
+.book-badge { position:absolute; top:8px; right:8px; font-size:10px; padding:2px 8px; border-radius:20px; background:var(--cover-badge); color:var(--cover-badge-ink); }
 .book-badge.mem { background:rgba(243,234,252,.95); color:#7c5cbf; }
 .book-cover-actions { position:absolute; bottom:8px; left:50%; transform:translateX(-50%); display:flex; gap:4px; opacity:0; transition:opacity .18s; white-space:nowrap; }
 .book:hover .book-cover-actions { opacity:1; }
 .book-act { background:rgba(30,35,45,.82); color:#fff; border:0; border-radius:14px; padding:4px 9px; font-size:10px; cursor:pointer; }
 .book-act.edit { background:rgba(59,111,212,.92); }
 .book-meta { padding:10px 4px 0; }
-.book-name { font-size:12px; font-weight:500; color:#3a2e1f; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.book-name { font-size:12px; font-weight:500; color:var(--text); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
 .book-date { font-size:10px; color:var(--muted2); margin-top:2px; }
-.shelf { height:12px; margin:0 0 18px; border-radius:3px; background:linear-gradient(180deg,#b99468,#8a6a45); box-shadow:0 3px 5px rgba(0,0,0,.15); }
+.shelf { height:12px; margin:0 0 18px; border-radius:3px; background:linear-gradient(180deg,var(--shelf-a),var(--shelf-b)); box-shadow:0 3px 5px rgba(0,0,0,.15); }
 .library-empty { grid-column:1/-1; text-align:center; padding:60px 20px; color:var(--muted); font-size:13px; }
-.library-empty .big { font-size:44px; color:#c9bca5; display:block; margin-bottom:12px; }
+.library-empty .big { font-size:44px; color:var(--muted2); display:block; margin-bottom:12px; }
 .cover-modal-box { width:min(520px,90vw); }
 .cover-modal-body { display:flex; gap:20px; padding:18px; }
 .cover-modal-body img { width:180px; border-radius:8px; box-shadow:2px 4px 14px rgba(0,0,0,.2); align-self:flex-start; }
