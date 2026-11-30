@@ -12,6 +12,22 @@ AgentVault is a friendly desktop app that collects the files and long-term memor
 
 ---
 
+## Screenshots
+
+| Overview — archive at a glance, daily output wave chart | My library — projects and memories as books on a shelf |
+|---|---|
+| ![Overview](docs/screenshot-overview.png) | ![Library](docs/screenshot-library.png) |
+
+| Full-text search — search inside every document | Timeline — mind map of daily output, click to open files |
+|---|---|
+| ![Search](docs/screenshot-search.png) | ![Timeline](docs/screenshot-timeline.png) |
+
+| Skill injection — one click installs a trigger skill into 9 agent platforms |
+|---|
+| ![Skill injection](docs/screenshot-skill-injection.png) |
+
+---
+
 ## Who is this for?
 
 - You use **more than one AI agent** (Claude Code, Cursor, WorkBuddy, Codex, Pi, DSH, Qoder, OpenCode, ZCode) and want their outputs in one place.
