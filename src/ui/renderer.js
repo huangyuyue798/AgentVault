@@ -7,17 +7,19 @@ function showBootError(msg) {
   } catch (_) {}
 }
 window.addEventListener('error', function (e) {
-  showBootError('界面加载出错：' + (e && e.message ? e.message : '未知错误') + ' @ ' + (e && e.filename ? e.filename.split('/').pop() : '?') + ':' + (e && e.lineno || '?'));
+  const _t = (window.AVI18n && window.AVI18n.t) || (k => k);
+  showBootError(_t('boot.loadError') + (e && e.message ? e.message : _t('boot.unknown')) + ' @ ' + (e && e.filename ? e.filename.split('/').pop() : '?') + ':' + (e && e.lineno || '?'));
 });
 window.addEventListener('unhandledrejection', function (e) {
+  const _t = (window.AVI18n && window.AVI18n.t) || (k => k);
   var r = e && e.reason;
-  showBootError('后台请求失败：' + ((r && (r.message || r.error)) || String(r || '未知错误')));
+  showBootError(_t('boot.backendError') + ((r && (r.message || r.error)) || String(r || _t('boot.unknown'))));
 });
 const $ = (id) => document.getElementById(id);
 // 依赖兜底：即使某个脚本未就绪，也不让整个 renderer 在顶层崩溃
 const I18N = window.AVI18n || { t: function (k) { return k; }, setLang: function () {}, getLang: function () { return 'zh'; }, DICT: {} };
 const { t, setLang, getLang } = I18N;
-const NO_BACKEND = new Proxy({}, { get: () => () => Promise.resolve({ ok: false, error: '后台未连接，请重启软件' }) });
+const NO_BACKEND = new Proxy({}, { get: () => () => Promise.resolve({ ok: false, error: I18N.t('boot.noBackend') }) });
 const api = window.vault || NO_BACKEND;
 // 事件绑定隔离：单个元素缺失不再中断后续所有绑定
 function bind(id, evt, fn) {
@@ -392,7 +394,7 @@ function loadPlatforms() {
     const scopeLabel = injectedHere.length ? t('injectedCount', { n: injectedHere.length }) : (p.detected ? t('detected') : t('notDetected'));
     return `<div class="platform">
       <div class="platform-top"><span class="dot" style="background:${p.color}"></span><span class="platform-name">${esc(p.name)}</span><span class="status ${p.detected?'':'off'}">● ${scopeLabel}</span></div>
-      <div class="platform-note">${esc(p.note)}</div>
+      <div class="platform-note">${esc(getLang()==='en' && p.noteEn ? p.noteEn : p.note)}</div>
       <div class="platform-target">${t('userTarget')}${esc(p.userTarget)}<br>${p.projectTarget ? t('projectTarget') + esc(p.projectTarget) : t('noProjectTarget')}</div>
       <div class="scope-row">
         <label><input type="radio" name="scope-${p.id}" value="user" checked>${t('userLevel')}</label>
@@ -574,7 +576,7 @@ function fillSettings() {
   $('archiveRootInput').value = STATE.isDefaultRoot ? '' : STATE.archiveRoot;
   $('archiveRootInput').placeholder = (getLang()==='zh'?'默认：':'Default: ') + STATE.appDir + (getLang()==='zh'?'\\资料库':'/Library');
   $('rootInfo').textContent = t('set.rootInfo', { a: STATE.appDir, c: STATE.configPath, w: STATE.appDirWritable ? 'Yes' : 'No' });
-  $('aboutList').innerHTML = PLATFORMS.map(p => `<div class="about-item"><span class="dot" style="background:${p.color}"></span><div class="grow"><b>${esc(p.name)}</b> — ${esc(p.note)}</div><a href="#" data-doc="${p.doc}">官方文档</a></div>`).join('');
+  $('aboutList').innerHTML = PLATFORMS.map(p => `<div class="about-item"><span class="dot" style="background:${p.color}"></span><div class="grow"><b>${esc(p.name)}</b> — ${esc(getLang()==='en' && p.noteEn ? p.noteEn : p.note)}</div><a href="#" data-doc="${p.doc}">${t('about.officialDoc')}</a></div>`).join('');
   return Promise.resolve();
 }
 
@@ -600,8 +602,8 @@ async function checkCoverEnv() {
   const mark = (b) => b ? '<span class="env-ok">✓ ' + (getLang()==='zh'?'就绪':'OK') + '</span>' : '<span class="env-no">✗ ' + (getLang()==='zh'?'未就绪':'missing') + '</span>';
   $('coverEnvResult').classList.remove('hidden');
   const zh = getLang() === 'zh';
-  $('coverEnvResult').innerHTML = `Python：${mark(r.python)} ${r.detail.pythonVersion || ''}<br>
-    Pillow：${mark(r.pillow)} ${r.detail.pillowVersion || ''}<br>
+  $('coverEnvResult').innerHTML = `${t('cover.python')}${mark(r.python)} ${r.detail.pythonVersion || ''}<br>
+    ${t('cover.pillow')}${mark(r.pillow)} ${r.detail.pillowVersion || ''}<br>
     ${zh ? 'DreamLite 仓库：' : 'DreamLite repo: '}${mark(r.dreamlite)} ${r.detail.modelPath || ''}<br>
     ${zh ? '推理脚本：' : 'Infer script: '}${mark(r.infer)}<br>
     ${zh ? '模型权重：' : 'Model weights: '}${mark(r.weights)}`;
